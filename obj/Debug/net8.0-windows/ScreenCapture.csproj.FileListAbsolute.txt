@@ -1,0 +1,14 @@
+C:\Users\wson\Documents\AI\Catpure\bin\Debug\net8.0-windows\ScreenCapture.exe
+C:\Users\wson\Documents\AI\Catpure\bin\Debug\net8.0-windows\ScreenCapture.deps.json
+C:\Users\wson\Documents\AI\Catpure\bin\Debug\net8.0-windows\ScreenCapture.runtimeconfig.json
+C:\Users\wson\Documents\AI\Catpure\bin\Debug\net8.0-windows\ScreenCapture.dll
+C:\Users\wson\Documents\AI\Catpure\bin\Debug\net8.0-windows\ScreenCapture.pdb
+C:\Users\wson\Documents\AI\Catpure\obj\Debug\net8.0-windows\ScreenCapture.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wson\Documents\AI\Catpure\obj\Debug\net8.0-windows\ScreenCapture.AssemblyInfoInputs.cache
+C:\Users\wson\Documents\AI\Catpure\obj\Debug\net8.0-windows\ScreenCapture.AssemblyInfo.cs
+C:\Users\wson\Documents\AI\Catpure\obj\Debug\net8.0-windows\ScreenCapture.csproj.CoreCompileInputs.cache
+C:\Users\wson\Documents\AI\Catpure\obj\Debug\net8.0-windows\ScreenCapture.dll
+C:\Users\wson\Documents\AI\Catpure\obj\Debug\net8.0-windows\refint\ScreenCapture.dll
+C:\Users\wson\Documents\AI\Catpure\obj\Debug\net8.0-windows\ScreenCapture.pdb
+C:\Users\wson\Documents\AI\Catpure\obj\Debug\net8.0-windows\ScreenCapture.genruntimeconfig.cache
+C:\Users\wson\Documents\AI\Catpure\obj\Debug\net8.0-windows\ref\ScreenCapture.dll
